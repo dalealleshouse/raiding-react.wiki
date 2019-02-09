@@ -1,1 +1,2 @@
 [[Introduction|Home]]
+[[Architecture|Architecture]]
