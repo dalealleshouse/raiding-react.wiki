@@ -51,3 +51,5 @@ Model View Intent
 >   * Intent
 >
 > [[Answers|Quiz 1]]
+
+[[Next|Why is State Management Hard in React]]
