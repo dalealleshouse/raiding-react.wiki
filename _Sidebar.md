@@ -1,2 +1,2 @@
-- [[Introduction|Home]]
-- [[Architecture|Architecture]]
+- [[Overview|Home]]
+- [[Archetypal UI Architecture|Archetypal UI Architecture]]
