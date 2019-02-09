@@ -104,7 +104,7 @@ demonstrates a simple state container that mimics the core functionality of
 >   * Publisher/Subscriber
 >   * Singleton
 >
-> [Answers](Q3.md)
+> [[Answers|Quiz 3]]
 
 > #### Exercise 6:
 > 1. Convert the state-container application to a `Redux` application via the:
