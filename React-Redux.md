@@ -118,13 +118,14 @@ Important Concepts:
 
     function PirateTicTacToe(props) {
       return (
-        <div>
-          <h1>Pirate Tic Tac Toe</h1>
-          <GameInfo player={props.player} winner={props.winner} />
-          {props.winner && <ResetGame onResetGame={props.onResetGame} />}
-          <GameBoard gameBoard={props.gameBoard} onPlay={props.onPlay} />
-          <GameScore />
-        </div>
+      ...
+              <GameInfo player={props.player} winner={props.winner} />
+              <GameBoard gameBoard={props.gameBoard} onPlay={props.onPlay} />
+            </div>
+            <div className="...">
+              <GameScore />
+              <ResetGame onResetGame={props.onResetGame} winner={props.winner} />
+      ...
       );
     }
 
@@ -175,3 +176,5 @@ Important Concepts:
     * People embed `Redux` in "reusable" components
     * Everyone uses `Redux`, even when they don't need it
     * People don't know how to build an app with just `React`
+
+[[Next|Unstated]]
