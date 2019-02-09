@@ -11,3 +11,5 @@ Objectives:
     * [[Build Your Own State Container]]
     * [[React-Redux]]
     * [[Unstated]]
+
+[[Next->|Archetypal UI Architecture]]
