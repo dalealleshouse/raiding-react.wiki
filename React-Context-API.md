@@ -156,3 +156,5 @@ the `Name That Pirate` game.
 
 #### Cons
 - The context can become unwieldy as it grows.
+
+[[Next|Build Your Own State Container]]
