@@ -14,5 +14,4 @@ managing state:
 > **has a negative impact on productivity** - It takes time to understand and
 > implement custom solutions.
 
-[Go Back](README.md#quiz-2)
 [[Go Back|Why is State Management Hard in React#quiz-2]]
