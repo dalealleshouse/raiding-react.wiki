@@ -119,13 +119,6 @@ Important Concepts:
     function PirateTicTacToe(props) {
       return (
       ...
-              <GameInfo player={props.player} winner={props.winner} />
-              <GameBoard gameBoard={props.gameBoard} onPlay={props.onPlay} />
-            </div>
-            <div className="...">
-              <GameScore />
-              <ResetGame onResetGame={props.onResetGame} winner={props.winner} />
-      ...
       );
     }
 
