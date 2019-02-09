@@ -36,3 +36,5 @@ Existing solutions for Model and Intent:
 >   * is so profound that `React` apps are endowed with spiritual qualities.
 >
 > [[Answers|Quiz 2]]
+
+[[Next|Obligatory History and Conjecture]]
