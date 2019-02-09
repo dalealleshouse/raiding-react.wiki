@@ -50,4 +50,4 @@ Model View Intent
 >   * View
 >   * Intent
 >
-> [Answers](Q1.md)
+> [[Answers|Q1]]
