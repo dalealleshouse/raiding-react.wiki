@@ -68,3 +68,5 @@ examining an example application.
 
 #### Cons
 - Data sharing is only possible via a component Parent/Child relationship
+
+[[Next|React Context API]]
