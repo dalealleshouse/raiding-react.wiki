@@ -1,5 +1,3 @@
-## Archetypal UI Architecture
-
 UI Architectures
 - Model View Controller (MVC)
 - Model View Presenter (MVP)
