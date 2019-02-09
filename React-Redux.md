@@ -131,11 +131,11 @@ Important Concepts:
 > #### Exercise 8:
 > 1. Add a new 'RESET_SCORE' action type to `actions/ActionTypes.js`
 >
-> 2. Add a new action creator to the action folder that generate an action with
+> 2. Add a new action creator to the action folder that generates an action with
 >    the type 'RESET_SCORE'. Use the  `actions/ResetGame.js` file as a template.
 >
 > 3. Update the `gameState` reducer to handle the `RESET_SCORE` action. It
->    should set `xWins` and `oWins` both to 0.
+>    should return a new state object with `xWins` and `oWins` set to 0.
 >
 > 4. Add a button to the `GameScore` components that dispatches the
 >    `RESET_SCORE` action. Note that this will require a `mapDispatchToProps`
