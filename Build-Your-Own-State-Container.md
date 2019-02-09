@@ -126,3 +126,5 @@ demonstrates a simple state container that mimics the core functionality of
 There are no pros and cons listed in this section because it's not advisable to
 build a custom state container. This section is meant to merely convey the
 concept about how `React` works under the hood.
+
+[[Next|React-Redux]]
