@@ -12,4 +12,4 @@ Objectives:
     * [[React-Redux]]
     * [[Unstated]]
 
-[[Next->|Archetypal UI Architecture]]
+[[Next|Archetypal UI Architecture]]
