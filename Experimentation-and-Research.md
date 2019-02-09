@@ -16,3 +16,9 @@ Start by cloning this project with the following command:
 git clone https://github.com/dalealleshouse/rading-react.git
 ```
 Complete the exercises in each subsection below.
+
+- [[React Component State API]]
+- [[React Context API]]
+- [[Build Your Own State Container]]
+- [[React-Redux]]
+- [[Unstated]]
