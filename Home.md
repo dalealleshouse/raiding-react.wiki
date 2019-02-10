@@ -2,6 +2,7 @@ This tutorial uses simple Pirate games to demonstrate `React` State Management
 principals.
 
 Objectives:
+
 - [[Archetypal UI Architecture]]
 - [[Why is State Management Hard in React]]
 - [[Obligatory History and Conjecture]]
