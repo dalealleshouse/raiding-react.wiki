@@ -15,7 +15,7 @@ examining an example application.
 >    editor should be vim, but anyway...) and familiarize yourself with the
 >    `React` components
 
-#### Important Concepts:
+Important Concepts:
 - All state is maintained in `React.Component` `state` and `props`. Therefore,
     state is localized to each component.
   * `props` are immutable
