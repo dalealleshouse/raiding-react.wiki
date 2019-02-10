@@ -32,4 +32,4 @@ The JS world is fickle, we shouldn't be...
 > Telling a developer that there is an existing mechanism for dealing with a
 > challenge is like telling a musician that there is already a song about love.
 
-- [[Next|Experimentation and Research]]
+[[Next|Experimentation and Research]]
