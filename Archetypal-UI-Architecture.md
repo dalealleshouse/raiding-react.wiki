@@ -1,3 +1,5 @@
+Presented by Natalie Brock
+
 UI Architectures
 - Model View Controller (MVC)
 - Model View Presenter (MVP)
