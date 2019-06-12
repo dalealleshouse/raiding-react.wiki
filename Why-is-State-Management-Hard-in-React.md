@@ -1,3 +1,5 @@
+### Presented by Gordon Ledgard
+
 Why is State Management a larger concern in `React` than in other UI frameworks?
 
 At `React`'s inception:
