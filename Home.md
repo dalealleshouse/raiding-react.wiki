@@ -1,17 +1,15 @@
 This tutorial, brought to you by Marauder, uses simple Pirate games to
 demonstrate `React` State Management principals.
 
-Goals:
+## Goals:
 - Cultivate an understanding of JavaScript UI state management principals
 - Endow participants with the tools required to make astute state management
     decisions 
 - Compare and contrast several popular state management solutions and expound
     upon their relevant use cases
-- Have fun creating/playing pirate games (what did you expect from
-    Marauder?)
+- Have fun creating/playing pirate games (what did you expect from Marauder?)
 
-Agenda:
-
+## Agenda:
 - [[Archetypal UI Architecture]]
 - [[Why is State Management Hard in React]]
 - [[Obligatory History and Conjecture]]
