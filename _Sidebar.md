@@ -8,5 +8,6 @@
     * [[Build Your Own State Container]]
     * [[React-Redux]]
     * [[Unstated]]
+    * [[MobX]]
 - [[Recommendations]]
 - [[Bibliography]]

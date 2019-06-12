@@ -1,3 +1,5 @@
+### Presented by Alex Mohr
+
 The next step is to examine `Redux`. However, before diving straight in, it's
 important to understand what `Redux` is trying to accomplish. This section
 demonstrates a simple state container that mimics the core functionality of

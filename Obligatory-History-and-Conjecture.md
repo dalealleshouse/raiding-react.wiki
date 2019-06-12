@@ -1,3 +1,5 @@
+### Presented by Dale Alleshouse
+
 > Feel free to skip this section. The intent is to point out the somewhat
 > capricious nature of the JS community. It should not be interrupted as a
 > condemnation.  The speed at which the community iterates has many positive

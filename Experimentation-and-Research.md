@@ -1,3 +1,5 @@
+### Presented by Josh Lazar
+
 The best way to understand state management is via example. *Do not interpret
 the example apps as canonical implementations*. They represent the minimum
 amount of code required to communicate concepts.

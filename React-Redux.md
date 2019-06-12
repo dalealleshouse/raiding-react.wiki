@@ -1,3 +1,5 @@
+### Presented by Brett Balco
+
 As demonstrated in the previous section, `Redux` on its own is fairly simple.
 Unfortunately, the complexity level swells as the number of reducers and actions
 increase. `React-Redux` is a package that attempts to assuage the complexity.

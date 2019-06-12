@@ -1,3 +1,5 @@
+### Presented by Howard Reith
+
 This section expands on the previous section by adding `React Context API` to
 the `Name That Pirate` game. 
 

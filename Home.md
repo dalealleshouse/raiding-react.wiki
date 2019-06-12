@@ -12,6 +12,7 @@ Objectives:
     * [[Build Your Own State Container]]
     * [[React-Redux]]
     * [[Unstated]]
+    * [[MobX]]
 - [[Recommendations]]
 
 [[Next|Archetypal UI Architecture]]
