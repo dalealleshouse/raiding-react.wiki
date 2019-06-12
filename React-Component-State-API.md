@@ -1,3 +1,5 @@
+### Presented by Dan Tipaldo
+
 The purpose of this section is to build competency with the `React State API` by
 examining an example application.
 
