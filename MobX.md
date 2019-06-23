@@ -136,7 +136,8 @@ Import Concepts:
 - Terse syntax with minimal boilerplate code.
 
 ### Cons
-- Complexity
+- Complexity - Although `MobX` is less complex to implement than `Redux`, it is
+    much more conceptually complex.
 - Opacity
 - Relies on "magical" constructs.
 - `MobX` has a comparatively steep learning curve. Therefore, this workshop
