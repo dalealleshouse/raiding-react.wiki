@@ -21,8 +21,8 @@ Keeping the above in mind, below are general recommendations:
 1. If you have an absolute need for sharing state globally, try something simple
    like `Unstated`.
 1. If you have an explicit need for the advanced functionality provided by
-   `Redux`, use it. An example is the need to hook into each and every state
-   updated.
+   `Redux`, use it. An example is a requirement to hook into each and every state
+   update.
 1. If you have an explicit need for granular control of render cycles that can't
    be accommodated easily by `shouldComponentUpdate`, consider using `MobX`.
 
