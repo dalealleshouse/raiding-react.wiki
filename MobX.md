@@ -2,12 +2,25 @@
 
 `MobX` is an example of a canonical implementation of the observer pattern. Much
 like `Redux`, `MobX` can be used independently of `React`. The `mobx-react`
-library provides "glue" between `React` and `MobX`.
+library provides "glue" between `React` and `MobX`. The guiding `MobX`
+Philosophy is summarised below:
+
+- Anything that can be derived from the application state, should be derived.
+- First library to combine reactivity with synchronous transactions.
+- Explicitly distinguishes the concept of derived-values and automatic side
+    effects (reactions)
+
+> #### Aside 
+>
+> **Observer Pattern**: Defines a one-to-many dependency between objects
+> so that when one object changes state, all its dependents are notified and
+> update automatically.
+
 
 > #### Exercise 11:
 > 1. Navigate to the `mobx` directory and run the following commands:
 >
->       ```bash
+>       ``` bash
 >       npm install
 >       npm start
 >       ```
@@ -18,109 +31,118 @@ library provides "glue" between `React` and `MobX`.
 >    yourself with the app
 >
 > 4. Open the `mobx` folder using your favorite editor (intuition should be
->    pointing toward VIM at this point) and familiarize yourself with the app.
+>    pointing toward VIM at this point) and familiarize yourself with the code.
 
 Import Concepts:
-- Unstated looks *very* similar to `React Context API`.
+- While `Redux` relies on immutable state snapshots and reference comparisons
+    to check for changes, `MobX` uses mutable state and a granular notification
+    system to track state changes.
 
-- Unstated requires the top level component to be wrapped in a `Provider`.
-    * Although not explicitly shown in the examples, it's possible to inject
-        `Subscriber` mocks into the `Provider` for testing purposes.
-    ``` javascript
-    // index.js
+- Much like `React Context API`, `MobX` stores are standard JavaScript objects.
+    ```
+    // AppStore.ts
+    export class AppStore {
+        ...
+    }
+    ```
+
+- There are two options for wrapping `MobX` store members: functions and
+    decorators. Functions make for fairly ugly code. Decorators are prettier;
+    however, the decorator standard is not yet finalized. Babel and Typescript
+    both have implementations, but they are subject to change. (In fact, they
+    already have changed a few times. This is why there are Babel and Typescript
+    packages for both proposed and legacy decorators.) Consumers should
+    carefully consider this! The project uses decorators for the sake of brevity
+    and readable code. At some point, the app may need reworked.
+
+- Properties on the store object decorated with `@observable` will trigger a
+    re-render of `React` components that have been decorated with `@observer`. 
+    ``` typescript
+    // AppStore.ts
+    export class AppStore {
+        ...
+      @observable
+      numberOfPirates: GameSize = 3;
+      ...
+    }
+
+    // GameBoard.tsx
+    @observer
+    export default class GameBoard extends React.Component<AppStoreProps> {
+        ...
+    }
+    ```
+
+- Although not explicitly required, it is a good practice to decorate all code
+    that updated store properties with `@action`. Actions ensure that each
+    function invocation triggers a single re-render.
+    ``` typescript
+    // AppStroe.ts
+    export class AppStore {
+      ...
+      @action.bound
+      checkAnswers(): void {
+        ...
+      }
+      ...
+    }
+    ```
+
+- The `mobx-redux` package uses `React Context API` to distribute the state
+    object to throughout the app. Components decorated with `@inject`
+    automatically get the store via props.
+
+    ``` typescript
+    // index.tsx
+    import {Provider} from 'mobx-react';
+    import appStore from './AppStore';
+
     ReactDOM.render(
-      <Provider>
-        <WalkThePlank />
+      <Provider store={appStore}>
+        <App />
       </Provider>,
       document.getElementById('root'),
     );
-    ```
 
-- Unstated holds all application state in an object the extends `Container`.
-    Additionally, all state mutations utilize the container's `setState` method.
-    *  Unstated's `setState` method runs asynchronously and returns a promise
-        (not demonstrated here).
-
-    ``` javascript
-    // StateContainer.js
-    export default class StateContainer extends Container {
-      state = {...defaultState};
-
-      chooseLetter(letter) {
-      ...
-        this.setState({
+    // GameBoard.tsx
+    @inject('store')
+    @observer
+    export default class GameBoard extends React.Component<AppStoreProps> {
+      render() {
+        const puzzle = this.props.store!.puzzle;
         ...
-        });
       }
-
-      newGame() {
-        this.setState({...defaultState, phrase: sample(phrases)});
-      }
-    }
-    ```
-
-- Components consume state via a `Subcribe` component.
-
-    ``` javascript
-    // Letter.js
-    function displayLetter(letter, chosen) {
-      if (letter === ' ' || chosen.includes(letter)) return letter;
-
-      return '_';
-    }
-
-    export default function(props) {
-      return (
-        <Subscribe to={[StateContainer]}>
-          {container => (
-            <span className="m-1">
-              {displayLetter(props.letter, container.state.chosenLetters)}
-            </span>
-          )}
-        </Subscribe>
-      );
     }
     ```
 
 > #### Exercise 12:
-> 1. Add a *Custom Phrase* button to the `Footer` component.
+> 1. Add a *New Game* button to the `AnswerBoard` component.
+>       - The button should only be visible when `puzzleState` from the
+>         `AppStore` is equal to `PuzzleState.SOLVED.`
+>       - When clicked, a new game should start with all relevant state reset.
 >
-> 2. Add a Text Box to the `Footer` component.
->
-> 3. Add a method to the `StateContainer` component that accepts a custom
->    phrase, transforms the phrase into uppercase letters, and sets the phrase
->    on the state object.
->       * Don't forget to reset any other relevant state
->       * Ensure your method doesn't mutate the state, that the resposiblity of
->         the `setstate` method.
+> 2. Create a new component named `GameScore`. Use `GameSizeSelector` as a
+>    template. Placement and styling is completely up you.
+>       - Every time wrong answers are submitted, the score should decrement
+>       - Every time correct answers are submitted, the score should be
+>         incremented
+
+### Pros
+- Enables sharing state between components that do not have a parent/child
+    relationship.
+- Provides very granular control over component render cycles.
+- Negates the need for calling something like `setState` on every applicable
+    state mutation.
+- Terse syntax with minimal boilerplate code.
+
+### Cons
+- Complexity
+- Opacity
+- Relies on "magical" constructs.
+- `MobX` has a comparatively steep learning curve. Therefore, this workshop
+    neglected minutia. It is *highly* recommended that consumers engage in self
+    study. The book *MobX Quick Start Guide: Supercharge the client state in
+    your React apps with MobX* by Pavan Podila and Michel Weststrate is highly
+    recommended.
 
 [[Next|Recommendations]]
-has a comparatively steep learning curve, but provides granular control over
-
-MobX uses a much stronger version of the observer pattern
-
-- Observer Pattern: Define a one-to-many dependency between objects so that when
-    one object changes state, all its dependents are notified and update
-    automatically.
-
-- MobX Philosophy
-    * Anything that can be derived from the application state, should be
-        derived. Automatically
-    * First library to combine reactivity with synchronous transactions
-    * explicitly distinguish the concept of derived-values and automatic side
-        effects (reactions)
-
-Redux relies on immutable state snapshots and reference comparisons between two
-snapshots to check for changes
-
-MobX uses mutable state and a granular notification system to track state
-changes
-
-
-A few words on decorators:
-- Although many examples use decorators, it is irresponsible IMO. The standard
-    is not yet finalized and has already changed a few times. This is why there
-    are Babel and TypeScript packages for both proposed and legacy decorators.
-    Including them now will virtually guarantee code that breaks in the future.
-
-Actions are responsible for triggering observables after they complete

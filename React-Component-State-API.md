@@ -67,6 +67,8 @@ Important Concepts:
 #### Pros
 - Simplicity
 - Little to no "magic" - no hidden logic
+- Negates the need for external libraries which leads to compatibility
+    complexity.
 
 #### Cons
 - Data sharing is only possible via a component Parent/Child relationship
