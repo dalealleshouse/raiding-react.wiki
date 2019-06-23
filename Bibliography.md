@@ -13,3 +13,6 @@ piece of work:
     https://medium.com/dailyjs/comparison-of-state-management-solutions-for-react-2161a0b4af7b
 - Cory House -
     https://twitter.com/housecor/status/962754389533429760?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E962754389533429760&ref_url=https%3A%2F%2Fblog.kentcdodds.com%2Fmedia%2F1e51deeba20cd3ed41a39eaacc3b05ba%3FpostId%3D66de608ccb24%26gi%3D8ea5a508b458
+- MobX Quick Start Guide: Supercharge the client state in your React apps with
+    MobX https://www.amazon.com/dp/B07FZ2DRF6/ref=cm_sw_em_r_mt_dp_U_uB5dDbMTBWTSP
+
