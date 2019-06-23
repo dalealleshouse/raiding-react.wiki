@@ -21,7 +21,10 @@ Keeping the above in mind, below are general recommendations:
 1. If you have an absolute need for sharing state globally, try something simple
    like `Unstated`.
 1. If you have an explicit need for the advanced functionality provided by
-   `Redux`, use it.
+   `Redux`, use it. Examples would be the need to hook into each and every state
+   updated.
+1. If you have an explicit need for granular control of render cycles that can't
+   be accommodated easily by `shouldComponentUpdate`, consider using `MobX`.
 
 The obvious counter-argument to the above recommendations is that it burdens the
 developer with choices. If there is a single "accepted" way to deal with state,
@@ -30,8 +33,8 @@ load of determining the best way to plumb the data. This is a fair point which
 is addressed as follows:
 
 - The choice of an unopinionated framework such as `React` implies a bias
-   toward developer options. If this is not the intent, it may be a good idea to reevaluate
-   the choice of front end frameworks.
+   toward developer options. If this is not the intent, it may be a good idea to
+   reevaluate the choice of front end frameworks.
 - Forcing everything to use a solution with enough complexity to solve all
    problems violate the principle of simplicity.
 
