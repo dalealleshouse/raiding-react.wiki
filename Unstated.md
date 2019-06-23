@@ -89,4 +89,4 @@ Import Concepts:
 >       * Ensure your method doesn't mutate the state, that the resposiblity of
 >         the `setstate` method.
 
-[[Next|Recommendations]]
+[[Next|MobX]]

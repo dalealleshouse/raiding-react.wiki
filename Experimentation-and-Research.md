@@ -24,3 +24,4 @@ Complete the exercises in each subsection below.
 - [[Build Your Own State Container]]
 - [[React-Redux]]
 - [[Unstated]]
+- [[MobX]]
