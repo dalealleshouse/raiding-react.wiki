@@ -155,7 +155,7 @@ the `Name That Pirate` game.
 - Simplicity
 - Little to no "magic" - no hidden logic
 - Data sharing is possible without a Parent/Child relationship via context
-- Negates the need for external libraries which leads to compatibility
+- Negates the need for external libraries which lead to compatibility
     complexity.
 
 #### Cons
