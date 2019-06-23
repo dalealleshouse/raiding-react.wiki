@@ -35,7 +35,7 @@ is addressed as follows:
 - The choice of an unopinionated framework such as `React` implies a bias toward
    developer options. If this is not the intent, it may be a good idea to
    reevaluate the choice of front end frameworks.
-- Forcing the use a single solution with enough complexity to solve all problems
+- Forcing the use of a single solution with enough complexity to solve all problems
     violates the principle of simplicity.
 
 In closing, a few quotes from the book "Extreme Programming Explained, Second
