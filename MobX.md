@@ -1,37 +1,8 @@
 ### Presented by Josh Lazar
 
-MobX uses a much stronger version of the observer pattern
-
-- Observer Pattern: Define a one-to-many dependency between objects so that when
-    one object changes state, all its dependents are notified and update
-    automatically.
-
-- MobX Philosophy
-    * Anything that can be derived from the application state, should be
-        derived. Automatically
-    * First library to combine reactivity with synchronous transactions
-    * explicitly distinguish the concept of derived-values and automatic side
-        effects (reactions)
-
-Redux relies on immutable state snapshots and reference comparisons between two
-snapshots to check for changes
-
-MobX uses mutable state and a granular notification system to track state
-changes
-
-
-A few words on decorators:
-- Although many examples use decorators, it is irresponsible IMO. The standard
-    is not yet finalized and has already changed a few times. This is why there
-    are Babel and TypeScript packages for both proposed and legacy decorators.
-    Including them now will virtually guarantee code that breaks in the future.
-
-Actions are responsible for triggering observables after they complete
-
-
-Unstated is a neophyte in the `React` ecosystem that is currently enjoying a
-good deal of hype. The fact that it is built on top of [[React Context API]] is
-fairly obvious from it's use.
+`MobX` is an example of a canonical implementation of the observer pattern. Much
+like `Redux`, `MobX` can be used independently of `React`. The `mobx-react`
+library provides "glue" between `React` and `MobX`.
 
 > #### Exercise 11:
 > 1. Navigate to the `mobx` directory and run the following commands:
@@ -40,10 +11,13 @@ fairly obvious from it's use.
 >       npm install
 >       npm start
 >       ```
-> 2. Once the app loads, play the `Divide the Booty` game to familiarize
+> 2. Take a minute to congratulate yourself on your adept use of npm commands
+>    throughout the course of this workshop.
+>
+> 3. Once the app loads, play the `Divide the Booty` game to familiarize
 >    yourself with the app
 >
-> 3. Open the `mobx` folder using your favorite editor (intuition should be
+> 4. Open the `mobx` folder using your favorite editor (intuition should be
 >    pointing toward VIM at this point) and familiarize yourself with the app.
 
 Import Concepts:
@@ -121,3 +95,32 @@ Import Concepts:
 >         the `setstate` method.
 
 [[Next|Recommendations]]
+has a comparatively steep learning curve, but provides granular control over
+
+MobX uses a much stronger version of the observer pattern
+
+- Observer Pattern: Define a one-to-many dependency between objects so that when
+    one object changes state, all its dependents are notified and update
+    automatically.
+
+- MobX Philosophy
+    * Anything that can be derived from the application state, should be
+        derived. Automatically
+    * First library to combine reactivity with synchronous transactions
+    * explicitly distinguish the concept of derived-values and automatic side
+        effects (reactions)
+
+Redux relies on immutable state snapshots and reference comparisons between two
+snapshots to check for changes
+
+MobX uses mutable state and a granular notification system to track state
+changes
+
+
+A few words on decorators:
+- Although many examples use decorators, it is irresponsible IMO. The standard
+    is not yet finalized and has already changed a few times. This is why there
+    are Babel and TypeScript packages for both proposed and legacy decorators.
+    Including them now will virtually guarantee code that breaks in the future.
+
+Actions are responsible for triggering observables after they complete

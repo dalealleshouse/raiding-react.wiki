@@ -86,7 +86,7 @@ Import Concepts:
 >    phrase, transforms the phrase into uppercase letters, and sets the phrase
 >    on the state object.
 >       * Don't forget to reset any other relevant state
->       * Ensure your method doesn't mutate the state, that the resposiblity of
->         the `setstate` method.
+>       * Ensure your method doesn't mutate the state, that the responsibility
+>         of the `setstate` method.
 
 [[Next|MobX]]
