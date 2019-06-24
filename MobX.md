@@ -122,7 +122,7 @@ Import Concepts:
 >       - When clicked, a new game should start with all relevant state reset.
 >
 > 2. Create a new component named `GameScore`. Use `GameSizeSelector` as a
->    template. Placement and styling is completely up you.
+>    template. Placement and styling is completely up to you.
 >       - Every time wrong answers are submitted, the score should decrement
 >       - Every time correct answers are submitted, the score should be
 >         incremented
