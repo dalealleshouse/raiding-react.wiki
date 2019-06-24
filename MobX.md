@@ -89,7 +89,7 @@ Import Concepts:
     ```
 
 - The `mobx-redux` package uses `React Context API` to distribute the state
-    object to throughout the app. Components decorated with `@inject`
+    object throughout the app. Components decorated with `@inject`
     automatically get the store via props.
 
     ``` typescript
