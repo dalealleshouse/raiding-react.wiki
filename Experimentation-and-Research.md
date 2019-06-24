@@ -1,4 +1,4 @@
-### Presented by Josh Lazar
+### Presented by Dale Alleshouse
 
 The best way to understand state management is via example. *Do not interpret
 the example apps as canonical implementations*. They represent the minimum
