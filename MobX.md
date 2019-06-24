@@ -1,4 +1,4 @@
-### Presented by Josh Lazar
+### Presented by Dale Alleshouse
 
 `MobX` is an example of a canonical implementation of the observer pattern. Much
 like `Redux`, `MobX` can be used independently of `React`. The `mobx-react`
