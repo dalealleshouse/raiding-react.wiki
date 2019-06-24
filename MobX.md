@@ -74,7 +74,7 @@ Import Concepts:
     ```
 
 - Although not explicitly required, it is a good practice to decorate all code
-    that updated store properties with `@action`. Actions ensure that each
+    that updates store properties with `@action`. Actions ensure that each
     function invocation triggers a single re-render.
     ``` typescript
     // AppStroe.ts
