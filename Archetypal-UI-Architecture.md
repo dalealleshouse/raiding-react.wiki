@@ -1,4 +1,4 @@
-### Presented by Natalie Brock
+### Presented by Howard Reith
 
 UI Architectures
 - Model View Controller (MVC)
