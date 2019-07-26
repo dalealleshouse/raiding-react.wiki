@@ -6,8 +6,6 @@
 - Model View View-Model (MVVM)
 - Model View Intent (MVI)
 
-The lines differentiating architectures can be fuzzy, so don't get too caught up in it.
-
 Figuring out what architecture is best for your use case can be very important, however that would be a workshop all on its own.
 
 We're going to assume we've decided that Model - View - Intent is what we need, since that's what React is.
