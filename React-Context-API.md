@@ -1,27 +1,31 @@
-### Presented by Howard Reith
+## Presented by Howie Reith
 
-This section expands on the previous section by adding `React Context API` to
-the `Name That Pirate` game. 
+This section expands on the previous by adding `React Context API` to
+the `Name That Pirate` game. To prepare for the next exercise, do the following: 
 
-> #### Exercise 3:
+> ### Exercise 3:
 > 1. Navigate to the `context-api` directory and run the following commands:
 >
 >       ```bash
 >       npm install
 >       npm start
 >       ```
-> 2. Once the app loads, notice that the behavior is identical to previous app
+> 2. Once the app loads, notice that the behavior is identical to the previous version.
 >
-> 3. Open the `context-api\src\AppProvider.js` file and study it's contents.
+> 3. Open the `context-api\src\AppProvider.js` file and study its contents.
 >    This is the only file that was added to the project.
 >
 > 4. Examine the changes made to the  `App.js`, `GameBoard.js`, and `Score.js`
 >    files.
 
-#### Important Concepts
-- `React Context API` allows data to be shared between components that do not
-    have a parent/child relationship.
-    * In the previous app, in order for the `Score` and `GameBoard` to share
+### Important Concepts
+React Context API allows data to be shared between components that do not
+    have a parent/child relationship. It is the state management tool we currently
+  use in "Marauder" and one which has grown in popularity since its release in late 2018.
+  If you've ever used themes in the popular [Styled Components](https://www.styled-components.com/docs/advanced) tool for React, that library makes
+  use of the Context API.
+
+In the previous app, in order for the `Score` and `GameBoard` to share
         data, the `App` component had to take responsibility for managing the
         correct and incorrect counts. This code is shown below.
 
@@ -60,9 +64,11 @@ the `Name That Pirate` game.
       }
       ...
     ```
-    * `React Context API` uses a context to share data. The context is created
-        in the component below. This component should be wrapped around any
-        portions of the application that share state
+
+Instead of relying on the highest-level component to keep track of things, React Context API creates a context that can be wrapped around the components involved. It's an approach best used in applications where you have several components that use and/or modify the same data but are separately and deeply nested within the component tree. 
+
+Here is the code for our context provider in our Pirate game:
+
     ``` javascript
     // App.js
     export const AppContext = React.createContext();
@@ -88,7 +94,8 @@ the `Name That Pirate` game.
       }
     }
     ```
-    * The `AppProvider` defined above gets wrapped around `GameBoard` and
+
+The `AppProvider` defined above gets wrapped around `GameBoard` and
         `Score` so that they can share state.
 
     ``` javascript
@@ -100,7 +107,8 @@ the `Name That Pirate` game.
     </AppProvider>
     ...
     ```
-    * The `Score` component uses `AppContext.Consumer` to display state
+
+The `Score` component uses `AppContext.Consumer` to display state
         contained in the context.
 
     ``` javascript
@@ -111,7 +119,8 @@ the `Name That Pirate` game.
     </AppContext.Consumer>
     ...
     ```
-    * The `GameBoard` component uses the functions defined in the context to
+
+The `GameBoard` component uses the functions defined in the context to
         update state stored in the context.
 
     ``` javascript
@@ -152,11 +161,10 @@ the `Name That Pirate` game.
 >    counts to 0
 
 #### Pros
-- Simplicity
-- Little to no "magic" - no hidden logic
-- Data sharing is possible without a Parent/Child relationship via context
-- Negates the need for external libraries which lead to compatibility
-    complexity.
+- Simple
+- Little to no hidden logic, i.e., no "magic."
+- Data sharing is possible without a Parent/Child relationship
+- Built into React negating the need for external libraries thus preventing conflicts and update woes.
 
 #### Cons
 - The context can become unwieldy as it grows.
