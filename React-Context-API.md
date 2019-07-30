@@ -149,13 +149,16 @@ The `GameBoard` component uses the functions defined in the context to
     ```
 
 > #### Exercise 4:
-> 1. Add a button to the App component in the location shown below.
+> 1. Add a button to the Score component in the location shown below.
 >   ``` html
->     <AppProvider />
->       <GameBoard />
->       <Score />
->       NEW BUTTON GOES HERE
->     </AppProvider>
+>              <AppContext.Consumer>
+>                {context => context.incorrect}
+>              </AppContext.Consumer>
+>            </span>
+>          </span>
+>        </h3>
+>        // HERE THERE BE A BUTTON
+>      </div>
 >   ```
 > 2. Add a click handler to the new button that resets the correct and incorrect
 >    counts to 0
