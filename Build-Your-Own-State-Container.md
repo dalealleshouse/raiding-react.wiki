@@ -117,11 +117,9 @@ demonstrates a simple state container that mimics the core functionality of
 >       npm i --save redux
 >       ```
 >       * Change the import at the top of the 'StateContainer.js` file.
->       ```javascript
->       // this line
->       import {createStore} from './Store';
->       // become this line
->       import {createStore} from 'redux';
+>       ```diff
+>       - import {createStore} from './Store';
+>       + import {createStore} from 'redux';
 >       ```
 > 2. Run the application and marvel at your genius.
 
