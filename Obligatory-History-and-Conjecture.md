@@ -21,9 +21,9 @@ Sequence of Events:
 - Factions in the community start to coalesce around new solutions such as
     `MobX`
 - `React` implements `Context API`
-- Factions in the community start proselytizing: "hey, maybe inherit `React`
-    state management this isn't so bad..."
-- Community says, "if `React` state management isn't so bad, we should create
+- Factions in the community start proselytizing: "Hey, maybe inherent `React`
+    state management isn't so bad..."
+- Community says, "If `React` state management isn't so bad, we should create
     another framework" - and thus `Unstated` was born.
 
 There has been much churn concerning best practices in this domain. Following
