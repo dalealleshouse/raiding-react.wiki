@@ -1,5 +1,3 @@
-## Presented by Howie Reith
-
 This section expands on the previous by adding `React Context API` to
 the `Name That Pirate` game. To prepare for the next exercise, do the following: 
 
