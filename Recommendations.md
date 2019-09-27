@@ -1,5 +1,3 @@
-### Presented by Dale Alleshouse
-
 One of the great software development myths is that there is a "right way" to do
 things. There are rarely clear-cut problems with solutions that are innately
 better than others. Every advantage is shackled to a trade-off. The context
